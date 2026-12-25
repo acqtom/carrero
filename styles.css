@@ -41,7 +41,7 @@ svg, img { display: block; }
   justify-content: space-between;
 }
 .logo { color: var(--cream); padding: 12px 0; }
-.logo .wordmark { width: 144px; }
+.logo .wordmark { width: 143px; }
 nav a { font-size: 16px; color: var(--cream); padding: 12px 0; transition: color .2s; }
 nav a:hover, nav a[aria-current] { color: var(--gold); }
 
