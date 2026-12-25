@@ -81,7 +81,7 @@ nav a:hover, nav a[aria-current] { color: var(--gold); }
 
 /* Vision */
 .letter { max-width: calc(912px + 2 * var(--gutter)); margin: 0 auto; padding: 132px var(--gutter) 0; }
-.banner { width: 100%; height: 320px; object-fit: cover; }
+.banner { width: 100%; height: auto; }
 .letter p + p { margin-top: 28px; }
 .intro { padding: 50px 0 64px; }
 .intro h1 { margin-bottom: 23px; font-weight: 350; font-size: 44px; line-height: 1.05; color: var(--cream); }
@@ -116,7 +116,6 @@ nav a:hover, nav a[aria-current] { color: var(--gold); }
 @media (max-width: 700px) {
   body { font-size: 18px; }
   .letter { padding-top: 88px; }
-  .banner { height: 200px; }
   .letter h3 { font-size: 26px; }
   .steps, .two { grid-template-columns: 1fr; }
   .stats dd { font-size: 27px; }
