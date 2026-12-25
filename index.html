@@ -23,22 +23,9 @@
   </header>
   <main class="hero">
     <svg class="mark" viewBox="0 0 375 375" aria-hidden="true">
-      <defs>
-        <clipPath id="mark">
-          <path d="M82 0h62a8 8 0 0 1 8 8v62a8 8 0 0 1-8 8H86a8 8 0 0 0-8 8v58a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V82a8 8 0 0 1 8-8h58a8 8 0 0 0 8-8V8a8 8 0 0 1 8-8z"/>
-          <path d="M82 0h62a8 8 0 0 1 8 8v62a8 8 0 0 1-8 8H86a8 8 0 0 0-8 8v58a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V82a8 8 0 0 1 8-8h58a8 8 0 0 0 8-8V8a8 8 0 0 1 8-8z" transform="matrix(-1 0 0 1 375 0)"/>
-          <path d="M82 0h62a8 8 0 0 1 8 8v62a8 8 0 0 1-8 8H86a8 8 0 0 0-8 8v58a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V82a8 8 0 0 1 8-8h58a8 8 0 0 0 8-8V8a8 8 0 0 1 8-8z" transform="matrix(1 0 0 -1 0 375)"/>
-          <path d="M82 0h62a8 8 0 0 1 8 8v62a8 8 0 0 1-8 8H86a8 8 0 0 0-8 8v58a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V82a8 8 0 0 1 8-8h58a8 8 0 0 0 8-8V8a8 8 0 0 1 8-8z" transform="matrix(-1 0 0 -1 375 375)"/>
-        </clipPath>
-        <linearGradient id="haze" x1="0" y1="0" x2="0" y2="1">
-          <stop offset=".12" stop-color="#55472c"/>
-          <stop offset=".6" stop-color="#55472c" stop-opacity="0"/>
-        </linearGradient>
-      </defs>
-      <g clip-path="url(#mark)">
-        <image class="terrain" href="assets/quarry.jpg" x="0" y="0" width="1076" height="375" preserveAspectRatio="none"/>
-        <rect width="375" height="375" fill="#2a2008" opacity=".35"/>
-        <rect width="375" height="375" fill="url(#haze)"/>
+      <mask id="atom"><image href="assets/atom-mask.png" width="375" height="375"/></mask>
+      <g mask="url(#atom)">
+        <image class="earth" href="assets/earth-surface.jpg" width="1159" height="375"/>
       </g>
     </svg>
     <h1>Transforming how<br>people enter<br><span>the workforce.</span></h1>
